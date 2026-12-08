@@ -87,6 +87,15 @@ import imgDriverVault1 from '../assets/images/drivervault-1.webp';
 import imgDriverVault2 from '../assets/images/drivervault-2.webp';
 import imgMxsRemastered1 from '../assets/images/mxs-remastered-1.webp';
 
+import imgPixelOps1 from '../assets/images/pixelops-1.webp';
+import imgPixelOps2 from '../assets/images/pixelops-2.webp';
+import imgPixelOps3 from '../assets/images/pixelops-3.webp';
+import imgPixelOps4 from '../assets/images/pixelops-4.webp';
+import imgPixelOps5 from '../assets/images/pixelops-5.webp';
+import imgPixelOps6 from '../assets/images/pixelops-6.webp';
+import imgPixelOps7 from '../assets/images/pixelops-7.webp';
+import imgPixelOps8 from '../assets/images/pixelops-8.webp';
+
 export interface Project {
   id: string;
   title: string;
@@ -122,6 +131,28 @@ export const projects: Project[] = [
     imageUrl: imgURLMiner1,
     imageUrls: [
       imgURLMiner1, imgURLMiner2, imgURLMiner3, imgURLMiner4, imgURLMiner5
+    ],
+    featured: true
+  },
+  {
+    id: 'pixelops-ai-office',
+    title: 'PixelOps - Oficina Virtual 3D de Agentes IA',
+    description: 'Oficina 3D interactiva en Next.js y Three.js para orquestar equipos de agentes IA (Gemini, OpenAI, Claude). Incluye 3 escenarios 3D, tablero Kanban, chat 1-a-1, métricas, Modo Demo y Vitest.',
+    descriptionEn: 'Interactive 3D virtual office built with Next.js and Three.js to orchestrate AI agent teams (Gemini, OpenAI, Claude). Features 3 3D scenes, Kanban board, 1-on-1 chat, metrics, Demo Mode & Vitest.',
+    technologies: ['Next.js', 'Three.js', 'Vercel AI SDK', 'TypeScript', 'Vitest'],
+    category: 'Full Stack',
+    githubUrl: 'https://github.com/RodriA45/pixelops',
+    demoUrl: 'https://pixelops-navy.vercel.app',
+    imageUrl: imgPixelOps1,
+    imageUrls: [
+      imgPixelOps1,
+      imgPixelOps2,
+      imgPixelOps3,
+      imgPixelOps4,
+      imgPixelOps5,
+      imgPixelOps6,
+      imgPixelOps7,
+      imgPixelOps8
     ],
     featured: true
   },
